@@ -1,0 +1,12 @@
+{
+  "name": "quick-note",
+  "version": "1.0.0",
+  "description": "Fast markdown note capture with YAML front matter",
+  "main": "quick-note.js",
+  "type": "module",
+  "scripts": {
+    "add": "node quick-note.js add",
+    "recent": "node quick-note.js recent"
+  },
+  "license": "MIT"
+}
